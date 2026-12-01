@@ -1,0 +1,19 @@
+name: '<light_purple>Coffre epic</light_purple>'
+model: 'epic'
+permission: ''
+daily: false
+cooldown-seconds: 0
+key:
+  name: '<light_purple>Clé epic</light_purple>'
+animation: orbital
+hologram:
+  lines:
+    - '<light_purple>Coffre epic</light_purple>'
+    - '<gray>Clic droit : aperçu</gray>'
+    - '<gray>Maj + clic droit : ouvrir</gray>'
+rewards:
+  - 'AMETHYST_SHARD:16'
+reward-commands: []
+message:
+  scope: PLAYER
+  text: '<gold>{player} a ouvert le coffre {crate} !</gold>'
