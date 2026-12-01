@@ -1,0 +1,19 @@
+name: '<gray>Coffre common</gray>'
+model: 'common'
+permission: ''
+daily: true
+cooldown-seconds: 0
+key:
+  name: '<gray>Clé common</gray>'
+animation: orbital
+hologram:
+  lines:
+    - '<gray>Coffre common</gray>'
+    - '<gray>Clic droit : aperçu</gray>'
+    - '<gray>Maj + clic droit : ouvrir</gray>'
+rewards:
+  - 'IRON_INGOT:8'
+reward-commands: []
+message:
+  scope: PLAYER
+  text: '<gold>{player} a ouvert le coffre {crate} !</gold>'
