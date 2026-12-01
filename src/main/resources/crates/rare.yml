@@ -1,19 +1,38 @@
-name: '<aqua>Coffre rare</aqua>'
+name: '<aqua><bold>TRÉSOR DU CHEVALIER</bold></aqua>'
 model: 'rare'
 permission: ''
 daily: false
 cooldown-seconds: 0
+lore:
+  - '<gray>Un trésor médiéval à découvrir.</gray>'
+  - '<aqua>Rareté : RARE</aqua>'
+  - '<gray>Récompenses garanties</gray>'
 key:
   name: '<aqua>Clé rare</aqua>'
+  model: 'key_rare'
+  lore:
+    - '<gray>Permet une ouverture du coffre associé.</gray>'
 animation: orbital
+cosmetics:
+  enabled: true
+  duration-ticks: 140
 hologram:
   lines:
-    - '<aqua>Coffre rare</aqua>'
-    - '<gray>Clic droit : aperçu</gray>'
-    - '<gray>Maj + clic droit : ouvrir</gray>'
+    - '<dark_gray>━━ <aqua>✦</aqua> ━━</dark_gray>'
+    - '<aqua><bold>TRÉSOR DU CHEVALIER</bold></aqua>'
+    - '<gray>◆ {count} récompenses garanties ◆</gray>'
+    - '<yellow>Clic gauche</yellow> <gray>» Aperçu</gray>'
+    - '<green>Clic droit</green> <gray>» Ouvrir</gray>'
+  opening-lines:
+    - '<aqua><bold>✦ TRÉSOR DU CHEVALIER ✦</bold></aqua>'
+    - '<yellow>Révélation du trésor...</yellow>'
+    - '<gray>{count} récompenses garanties</gray>'
 rewards:
   - 'GOLD_INGOT:8'
+  - 'DIAMOND:2'
+  - 'LAPIS_LAZULI:16'
+  - 'GOLDEN_APPLE:2'
 reward-commands: []
 message:
   scope: PLAYER
-  text: '<gold>{player} a ouvert le coffre {crate} !</gold>'
+  text: '<aqua>{player} a ouvert le coffre {crate} !</aqua>'
