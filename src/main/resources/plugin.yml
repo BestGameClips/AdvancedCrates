@@ -1,0 +1,13 @@
+name: AdvancedCrates
+version: '${project.version}'
+main: fr.advancedcrates.AdvancedCrates
+api-version: '26.2'
+commands:
+  ac:
+    description: Caisses médiévales
+    aliases: [advancedcrates]
+permissions:
+  advancedcrates.admin:
+    default: op
+  advancedcrates.use:
+    default: true
