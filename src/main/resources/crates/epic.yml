@@ -1,19 +1,38 @@
-name: '<light_purple>Coffre epic</light_purple>'
+name: '<light_purple><bold>TRÉSOR DU MAGE</bold></light_purple>'
 model: 'epic'
 permission: ''
 daily: false
 cooldown-seconds: 0
+lore:
+  - '<gray>Un trésor médiéval à découvrir.</gray>'
+  - '<light_purple>Rareté : EPIC</light_purple>'
+  - '<gray>Récompenses garanties</gray>'
 key:
   name: '<light_purple>Clé epic</light_purple>'
+  model: 'key_epic'
+  lore:
+    - '<gray>Permet une ouverture du coffre associé.</gray>'
 animation: orbital
+cosmetics:
+  enabled: true
+  duration-ticks: 140
 hologram:
   lines:
-    - '<light_purple>Coffre epic</light_purple>'
-    - '<gray>Clic droit : aperçu</gray>'
-    - '<gray>Maj + clic droit : ouvrir</gray>'
+    - '<dark_gray>━━ <light_purple>✦</light_purple> ━━</dark_gray>'
+    - '<light_purple><bold>TRÉSOR DU MAGE</bold></light_purple>'
+    - '<gray>◆ {count} récompenses garanties ◆</gray>'
+    - '<yellow>Clic gauche</yellow> <gray>» Aperçu</gray>'
+    - '<green>Clic droit</green> <gray>» Ouvrir</gray>'
+  opening-lines:
+    - '<light_purple><bold>✦ TRÉSOR DU MAGE ✦</bold></light_purple>'
+    - '<yellow>Révélation du trésor...</yellow>'
+    - '<gray>{count} récompenses garanties</gray>'
 rewards:
   - 'AMETHYST_SHARD:16'
+  - 'EXPERIENCE_BOTTLE:16'
+  - 'EMERALD:12'
+  - 'DIAMOND:4'
 reward-commands: []
 message:
   scope: PLAYER
-  text: '<gold>{player} a ouvert le coffre {crate} !</gold>'
+  text: '<light_purple>{player} a ouvert le coffre {crate} !</light_purple>'
