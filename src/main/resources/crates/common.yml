@@ -1,19 +1,38 @@
-name: '<gray>Coffre common</gray>'
+name: '<gray><bold>TRÉSOR DU VILLAGE</bold></gray>'
 model: 'common'
 permission: ''
 daily: true
 cooldown-seconds: 0
+lore:
+  - '<gray>Un trésor médiéval à découvrir.</gray>'
+  - '<gray>Rareté : COMMON</gray>'
+  - '<gray>Récompenses garanties</gray>'
 key:
   name: '<gray>Clé common</gray>'
+  model: 'key_common'
+  lore:
+    - '<gray>Permet une ouverture du coffre associé.</gray>'
 animation: orbital
+cosmetics:
+  enabled: true
+  duration-ticks: 140
 hologram:
   lines:
-    - '<gray>Coffre common</gray>'
-    - '<gray>Clic droit : aperçu</gray>'
-    - '<gray>Maj + clic droit : ouvrir</gray>'
+    - '<dark_gray>━━ <gray>✦</gray> ━━</dark_gray>'
+    - '<gray><bold>TRÉSOR DU VILLAGE</bold></gray>'
+    - '<gray>◆ {count} récompenses garanties ◆</gray>'
+    - '<yellow>Clic gauche</yellow> <gray>» Aperçu</gray>'
+    - '<green>Clic droit</green> <gray>» Ouvrir</gray>'
+  opening-lines:
+    - '<gray><bold>✦ TRÉSOR DU VILLAGE ✦</bold></gray>'
+    - '<yellow>Révélation du trésor...</yellow>'
+    - '<gray>{count} récompenses garanties</gray>'
 rewards:
   - 'IRON_INGOT:8'
+  - 'BREAD:16'
+  - 'COAL:16'
+  - 'COPPER_INGOT:8'
 reward-commands: []
 message:
   scope: PLAYER
-  text: '<gold>{player} a ouvert le coffre {crate} !</gold>'
+  text: '<gray>{player} a ouvert le coffre {crate} !</gray>'
