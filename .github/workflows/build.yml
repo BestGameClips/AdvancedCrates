@@ -1,7 +1,7 @@
 name: Build AdvancedCrates
 on:
   push:
-    branches: [main]
+    branches: [main, v2-dev]
     tags: ['v*']
   workflow_dispatch:
 permissions:
@@ -26,6 +26,7 @@ jobs:
           name: AdvancedCrates
           path: dist/
       - name: Publish version after successful build
+        if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
