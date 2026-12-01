@@ -1,0 +1,19 @@
+name: '<gold>Coffre legendary</gold>'
+model: 'legendary'
+permission: ''
+daily: false
+cooldown-seconds: 0
+key:
+  name: '<gold>Clé legendary</gold>'
+animation: orbital
+hologram:
+  lines:
+    - '<gold>Coffre legendary</gold>'
+    - '<gray>Clic droit : aperçu</gray>'
+    - '<gray>Maj + clic droit : ouvrir</gray>'
+rewards:
+  - 'DIAMOND:8'
+reward-commands: []
+message:
+  scope: PLAYER
+  text: '<gold>{player} a ouvert le coffre {crate} !</gold>'
