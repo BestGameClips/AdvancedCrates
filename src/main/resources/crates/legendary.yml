@@ -1,18 +1,38 @@
-name: '<gold>Coffre legendary</gold>'
+name: '<gold><bold>TRÉSOR ROYAL</bold></gold>'
 model: 'legendary'
 permission: ''
 daily: false
 cooldown-seconds: 0
+lore:
+  - '<gray>Un trésor médiéval à découvrir.</gray>'
+  - '<gold>Rareté : LEGENDARY</gold>'
+  - '<gray>Récompenses garanties</gray>'
 key:
   name: '<gold>Clé legendary</gold>'
+  model: 'key_legendary'
+  lore:
+    - '<gray>Permet une ouverture du coffre associé.</gray>'
 animation: orbital
+cosmetics:
+  enabled: true
+  duration-ticks: 140
 hologram:
   lines:
-    - '<gold>Coffre legendary</gold>'
-    - '<gray>Clic droit : aperçu</gray>'
-    - '<gray>Maj + clic droit : ouvrir</gray>'
+    - '<dark_gray>━━ <gold>✦</gold> ━━</dark_gray>'
+    - '<gold><bold>TRÉSOR ROYAL</bold></gold>'
+    - '<gray>◆ {count} récompenses garanties ◆</gray>'
+    - '<yellow>Clic gauche</yellow> <gray>» Aperçu</gray>'
+    - '<green>Clic droit</green> <gray>» Ouvrir</gray>'
+  opening-lines:
+    - '<gold><bold>✦ TRÉSOR ROYAL ✦</bold></gold>'
+    - '<yellow>Révélation du trésor...</yellow>'
+    - '<gray>{count} récompenses garanties</gray>'
 rewards:
   - 'DIAMOND:8'
+  - 'EMERALD:24'
+  - 'NETHERITE_SCRAP:2'
+  - 'GOLDEN_APPLE:4'
+  - 'EXPERIENCE_BOTTLE:32'
 reward-commands: []
 message:
   scope: PLAYER
