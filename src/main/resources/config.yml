@@ -1,33 +1,12 @@
 pack:
-  url: 'https://github.com/BestGameClips/AdvancedCrates-RessourcesPacks/releases/download/v0.1.0/ResourcePack.zip'
-  sha1: ''
+  repository: 'BestGameClips/AdvancedCrates-RessourcesPacks'
+  url: 'https://github.com/BestGameClips/AdvancedCrates-RessourcesPacks/releases/download/v0.5.0/ResourcePack.zip'
+  sha1: 'f57673910bd35d64aeb3a5f3173cad42f0c62863'
   auto-send: true
+  automatic-update: false
+  custom-menu-icons: false
+  custom-sounds: true
 updates:
   repository: 'BestGameClips/AdvancedCrates'
   automatic: false
   interval-minutes: 60
-crates:
-  common:
-    name: 'Coffre du village'
-    model: common
-    animation: orbital
-    cooldown-seconds: 0
-    daily: true
-    rewards:
-      - 'IRON_INGOT:8'
-      - 'BREAD:16'
-  rare:
-    name: 'Coffre du chevalier'
-    model: rare
-    animation: cinematic
-    rewards: ['GOLD_INGOT:8', 'DIAMOND:2']
-  epic:
-    name: 'Coffre du mage'
-    model: epic
-    animation: mystic
-    rewards: ['AMETHYST_SHARD:16', 'EXPERIENCE_BOTTLE:8']
-  legendary:
-    name: 'Coffre royal'
-    model: legendary
-    animation: instant
-    rewards: ['DIAMOND:8', 'EMERALD:16']
